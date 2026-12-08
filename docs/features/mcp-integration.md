@@ -61,12 +61,12 @@ A `GeminiToolAdapter` reads the same tool definitions and converts them to Gemin
 | `get_identity_readiness` | Which step of identity setup is broken and the next action for each, counts only (read-only) | None |
 | `get_wearable_assignments` | Household members grouped with all their currently bound wearable devices, plus unbound devices (read-only) | None |
 | `get_wearable_device_status` | Registered wearable devices with last-heard time, battery level, and active binding state (read-only) | `active_only` (optional, default false) |
-| `get_person_sightings`     | Camera sighting history for a person                         | `person_id`, `limit`                          |
 | `get_person_activities`    | Recent detected activities (eating, sleeping, etc.)          | `person_id`, `activity_type`, `minutes`       |
 | `get_workflow_executions`  | Recent pipeline workflow executions                          | `rule_name`, `status`, `limit` (optional)     |
 | `get_rule_pipeline`        | Pipeline step definitions for a rule                         | `rule_id`                                     |
 | `trigger_rule`             | Manually trigger a rule's pipeline execution                 | `rule_id`                                     |
 | `get_eink_display_status`  | Active e-ink image state for one or all displays             | `sensor_id` (optional)                        |
+| `run_companion_surface_test` | Make one companion screen wake, chime, and stay awake for a short lease; an offline screen is reported, never substituted | `surface_id`, `microphone` (optional, default false) |
 | `get_local_datetime`       | Current local date and time for the household's timezone     | None                                          |
 | `get_weather`              | Current weather from Home Assistant                          | None                                          |
 | `get_person_timeline`      | Chronological timeline of activities and sightings for a person | `person_id`, `minutes` (optional)          |
@@ -88,6 +88,10 @@ A `GeminiToolAdapter` reads the same tool definitions and converts them to Gemin
 | `list_keyframe_frames`      | Keyframes grouped per physical source frame for identity review | `person_id`, `camera_id`, `tag_reason`, `conflict_only`, `pending_review_only`, `limit`, `offset` (all optional) |
 | `propose_identity_correction` | Propose an observation-bounded identity correction segment for a PH | `ph_id`, `observation_id`, `at` (optional) |
 | `get_identity_correction_job` | Status of an identity correction job                  | `revision_id` |
+| `list_routines`             | Guided routines with step counts                        | `person_id`, `limit`, `offset` (all optional) |
+| `get_routine`               | One guided routine and its ordered steps                | `routine_id` |
+| `list_guided_sessions`      | Live and past guided sessions                           | `person_id`, `status`, `limit`, `offset` (all optional) |
+| `get_guided_session_detail` | A guided session with its current step, timeline events, and transcript | `session_id` |
 | `get_active_guided_step`    | Current step of an active guided session                | `session_id` |
 | `mark_guided_step_complete` | Propose that the resident completed the current guided step | `session_id`, `step_ord`, `note` (optional) |
 | `repeat_guided_step`        | Rephrase and repeat the current guided step             | `session_id` |
@@ -166,7 +170,7 @@ curl -X POST \
 curl -X POST \
   -H "X-API-Key: $CC_MCP_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","method":"tools/call","params":{"name":"get_person_sightings","arguments":{"person_id":"grandma"}},"id":2}' \
+  -d '{"jsonrpc":"2.0","method":"tools/call","params":{"name":"get_person_location","arguments":{"person_id":"grandma"}},"id":2}' \
   http://localhost:8000/mcp
 ```
 
