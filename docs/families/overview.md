@@ -8,7 +8,7 @@ These pages are for families and care partners deciding whether it fits their ho
 
 Motion sensors alert often and say little about what happened. Cloud cameras send a relative's private life to someone else's servers. Cognitive Companion runs in the home and tells you where someone is, what changed, and whether it needs you now.
 
-## What it does, in plain terms
+## What it does
 
 - Notices routine changes such as pacing, long stretches of stillness, unusually long bathroom visits, and moving around at night.
 - Reminds the senior at the right moment, like a medication prompt in the afternoon or a safety reminder when they step toward the stove.

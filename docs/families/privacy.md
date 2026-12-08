@@ -44,7 +44,7 @@ Wearable tags (such as a BLE wristband, clip, or smartwatch) are completely opti
 
 ## Who can see what
 
-Access runs on keys with specific permissions, so a caregiver, an admin, and a connected device each see only what their role allows. There is no public dashboard and no shared cloud login: someone has to be granted access on your own system to see anything.
+Access runs on keys with specific permissions. A caregiver, an admin, and a connected device each see only what their role allows. There is no public dashboard and no shared cloud login: someone has to be granted access on your own system to see anything.
 
 ## Limits
 

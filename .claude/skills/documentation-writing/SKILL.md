@@ -42,7 +42,7 @@ Write like professional product and platform documentation: clear, calm, specifi
 
 On the home, family, and Vision pages, write headlines bold and short: six words or fewer where possible, and fragments are welcome. Cut any subhead that repeats the heading. A claim must be true of the shipped system, and safety and privacy wording keeps its full meaning. Reference pages stay calm and precise.
 
-Avoid the reflexes that crept in here before: `rather than`, trailing `, so it` or `, so you` clauses, and colon reveals. Note that `seamless` in the TTS docs is an engine name, not filler.
+Avoid the reflexes that crept in here before: `rather than`, trailing `, so it` or `, so you` clauses, and colon reveals. Also cut `in one place`, `at a glance`, `in plain terms`, `everything you need`, `peace of mind`, and teaser endings such as "Curious how...?"; end a page with plain links. Note that `seamless` in the TTS docs is an engine name, not filler.
 
 ### Replace This With That
 

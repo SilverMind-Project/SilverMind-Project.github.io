@@ -24,10 +24,10 @@ Cognitive Companion is an agent built for one domain. It perceives the home thro
 
 Putting an agent in the home of a vulnerable adult needs controls, and they are part of the architecture:
 
-- Every autonomous run records an immutable graph snapshot and timeline, so a caregiver or operator can see what the agent saw, decided, and did.
+- Every autonomous run records an immutable graph snapshot and timeline. A caregiver or operator can see what the agent saw, decided, and did.
 - In the guided companion, the voice agent proposes and deterministic code decides. Advancing a step, escalating, and safety checks never depend on the model.
 - Caregivers confirm or dismiss each behavioral signal, and the answer stays with the record. Over time this shows which alerts were worth the interruption.
-- The MCP tools are authenticated, permissioned, and shared with the internal voice agent, so every integration reaches household state through the same path.
+- The MCP tools are authenticated, permissioned, and shared with the internal voice agent. Every integration reaches household state through the same path.
 
 ## What works today
 
@@ -37,14 +37,14 @@ As of v0.7.2 the system runs end to end across several services:
 - <!-- count:wire_signal_kinds -->Ten behavioral signals, each measured against the person's own history: nine for dementia care (pacing, sundowning, long bathroom visits, nighttime movement, prolonged stillness, unexplained absence, suspected falls, gait slowing, and elevated restlessness) and a same-clothes hygiene signal. Fall detection, restlessness, and same-clothes are opt-in per deployment.
 - A rules pipeline with <!-- count:step_types -->29 step types and <!-- count:channel_types -->7 notification channels, used for caregiver alerts and reminders to the senior.
 - A personal knowledge repository with caregiver-curated info cards, memory quizzes, and a voice companion the senior can talk to.
-- An MCP server with <!-- count:mcp_tools -->69 tools, used by external AI agents and the built-in voice agent through one authenticated interface.
+- An MCP server with <!-- count:mcp_tools -->73 tools, used by external AI agents and the built-in voice agent through one authenticated interface.
 - A caregiver workspace and live views of the running pipeline.
 
 Each capability shipped with tests, and the tracking work with frame-replay proofs. The [roadmap](/roadmap) lists when each landed.
 
 ## What comes next
 
-Near-term work makes a new deployment useful sooner: pipeline templates, so setup does not start from a blank canvas, and an activity timeline that shows caregivers the day at a glance. Longer term, the goal is a system a non-specialist can have installed and rely on.
+Near-term work makes a new deployment useful sooner: pipeline templates for common rules, and an activity timeline of the day for caregivers. Longer term, the goal is a system a non-specialist can have installed and rely on.
 
 See the [roadmap](/roadmap) for what has shipped and what is proposed.
 

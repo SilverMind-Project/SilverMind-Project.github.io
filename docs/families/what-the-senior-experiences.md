@@ -35,4 +35,4 @@ If a routine looks unusual, the companion often checks in with the senior before
 
 ---
 
-Curious how the same moment looks from the family's side? See [what caregivers see](/families/what-you-see). To follow where these conversations go, read [privacy and trust](/families/privacy).
+Next: [what caregivers see](/families/what-you-see) and [privacy and trust](/families/privacy).

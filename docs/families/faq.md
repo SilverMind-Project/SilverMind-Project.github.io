@@ -26,7 +26,7 @@ No. The system reminds and alerts but never acts for the senior. It prompts some
 
 ## Who can see the data?
 
-Only people you grant access to, on your own system. Access is controlled by keys tied to specific roles, so a caregiver, an admin, and a device each see only what their role allows. There is no public page and no shared cloud login.
+Only people you grant access to, on your own system. Access is controlled by keys tied to specific roles. A caregiver, an admin, and a device each see only what their role allows. There is no public page and no shared cloud login.
 
 ## Can the senior turn it off or push back?
 

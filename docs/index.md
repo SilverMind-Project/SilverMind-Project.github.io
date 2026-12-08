@@ -27,7 +27,7 @@ titleTemplate: Agentic AI for aging in place
   <div class="hx-wrap hx-split">
     <div>
       <h2>Care from a distance.</h2>
-      <p class="hx-sub">Cognitive Companion turns cameras and sensors in the home into short answers a caregiver can use: where someone is, what changed, and when help may be needed.</p>
+      <p class="hx-sub">Short answers from cameras and sensors in the home: where someone is, what changed, and when help may be needed.</p>
     </div>
     <HomeVideo />
   </div>
@@ -48,7 +48,7 @@ titleTemplate: Agentic AI for aging in place
     </div>
     <div>
       <h3>Keep identity close</h3>
-      <p>Family facts, medication notes, and preferences live in one place. The voice companion answers from them.</p>
+      <p>Caregivers add family facts, medication notes, and preferences. The voice companion answers from them.</p>
     </div>
     <div>
       <h3>Give caregivers context</h3>
@@ -84,7 +84,7 @@ titleTemplate: Agentic AI for aging in place
       <article class="hx-tile">
         <div>
           <h3>Open to the agent ecosystem</h3>
-          <p>A built-in Model Context Protocol server exposes <!-- count:mcp_tools -->69 tools. Claude, custom agents, and the voice companion use the same authenticated interface.</p>
+          <p>A built-in Model Context Protocol server exposes <!-- count:mcp_tools -->73 tools. Claude, custom agents, and the voice companion use the same authenticated interface.</p>
         </div>
         <HomeLoopVideo name="companion" label="The resident tablet: the microphone turns on, the waveform follows speech, and the conversation appears" :width="1280" :height="824" />
       </article>
@@ -163,7 +163,7 @@ titleTemplate: Agentic AI for aging in place
   <div class="home-section builder-section">
     <div class="builder-copy">
       <h2>Read the code.</h2>
-      <p>Realtime sensor fusion, Bayesian identity resolution, local inference, vision reasoning inside agent workflows, a <!-- count:mcp_tools -->69-tool MCP server, and a voice agent with function calling.</p>
+      <p>Realtime sensor fusion, Bayesian identity resolution, local inference, vision reasoning inside agent workflows, a <!-- count:mcp_tools -->73-tool MCP server, and a voice agent with function calling.</p>
     </div>
     <div class="builder-actions">
       <a class="home-link-button" href="/features/pipeline.html">View features</a>

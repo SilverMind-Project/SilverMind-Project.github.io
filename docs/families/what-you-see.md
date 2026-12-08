@@ -35,7 +35,7 @@ The system learns each person's normal day and flags seven kinds of change:
 | Absence | Not being seen for longer than you would expect at this time of day |
 | Gait slowing | Walking more slowly over the last four weeks than in the four weeks before |
 
-Each is measured against that person's own history, so an ordinary long shower stays quiet, and a pattern has to hold before the system says anything. A signal prompts a check; it is not a medical finding.
+Each is measured against that person's own history. An ordinary long shower stays quiet, and a pattern has to hold before the system says anything. A signal prompts a check; it is not a medical finding.
 
 Three more are off unless your installer turns them on: a suspected fall, restlessness while staying in one place, and wearing the same clothes day after day.
 
